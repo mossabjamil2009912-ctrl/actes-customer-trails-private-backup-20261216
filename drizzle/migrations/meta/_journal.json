@@ -1,0 +1,83 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796333899284,
+      "tag": "0000_import_actes_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796336439351,
+      "tag": "0001_user_team",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796336446096,
+      "tag": "0002_quotes_created_via",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796336452070,
+      "tag": "0003_study_sms_kind_send_after",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1797373884582,
+      "tag": "0004_apply_imported_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1797373907136,
+      "tag": "0005_add_station_tables_and_columns",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1797374217783,
+      "tag": "0006_latest_monitoring_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1797374257690,
+      "tag": "0007_restore_original_telemetry_and_noc_functions",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1797374325084,
+      "tag": "0008_align_empty_station_link_constraints",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1797374572337,
+      "tag": "0009_restore_latest_december_15_records",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1797375347341,
+      "tag": "0010_import_december15_csv_missing_records",
+      "breakpoints": true
+    }
+  ]
+}

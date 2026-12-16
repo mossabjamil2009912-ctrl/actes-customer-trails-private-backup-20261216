@@ -1,0 +1,65 @@
+[
+  {
+    "capability": "code",
+    "source": "b623c334 @ 851fb414; data snapshot 7e2f3471 @ 6b60fdb8",
+    "outcome": "Requested b623c334 source at 851fb414 imported; managed clients and pinned runtime retained.",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "schema",
+    "source": "b623c334 @ 851fb414; data snapshot 7e2f3471 @ 6b60fdb8",
+    "outcome": "Monitoring, reports, portal links and source telemetry/NOC functions reconciled through migrations.",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "records",
+    "source": "b623c334 @ 851fb414; data snapshot 7e2f3471 @ 6b60fdb8; December 15 user CSV archive (26 tables, 7603 source rows)",
+    "outcome": "Initial 2729-row snapshot retained. Applied user-approved insert-only CSV migration with all source primary keys verified and every pre-existing row checked unchanged. Final counts: customers 81, messages 2320, quotes 45, orders 5, system_readings 3527, system_daily 67, system_alerts 24, bot_button_locks 1006. Multiline CSV records corrected prior overcounts.",
+    "status": "verified",
+    "next_action": "None for supplied rows. Existing values intentionally not overwritten."
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "b623c334 @ 851fb414; data snapshot 7e2f3471 @ 6b60fdb8",
+    "outcome": "169 private storage files preserved under data/storage; private catalogs, crm-attachments and study-files buckets created. Bytes not uploaded: offered storage_upload requires public SELECT; no public access granted and no service-role copying script run.",
+    "status": "blocked",
+    "next_action": "A supported private-bucket upload mechanism is needed; current tools do not offer one."
+  },
+  {
+    "capability": "assets",
+    "source": "b623c334 @ 851fb414; data snapshot 7e2f3471 @ 6b60fdb8",
+    "outcome": "1082 source media pointers downloaded from their exact source URLs, reuploaded and references rewritten.",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "authorization",
+    "source": "b623c334 @ 851fb414; data snapshot 7e2f3471 @ 6b60fdb8",
+    "outcome": "Administrator and NOC edit passwords saved securely; encryption secrets generated. Browser verified sales login and temporary customer note save; temporary record removed.",
+    "status": "partial",
+    "next_action": "FLOW_PIN, ENGINEER_ADDER_CODE and retained external shared secrets not supplied."
+  },
+  {
+    "capability": "external providers",
+    "source": "b623c334 @ 851fb414; data snapshot 7e2f3471 @ 6b60fdb8",
+    "outcome": "Existing n8n, SMS, telemetry, Firebase push, GitHub and AI code retained. GitHub API reconnected after workspace move; source repository read returned HTTP 200. AI contracts generated for original models; live inference not exercised.",
+    "status": "pending",
+    "next_action": "Connect n8n and supply retained provider credentials securely; do not treat missing telemetry as working live data."
+  },
+  {
+    "capability": "schedules",
+    "source": "b623c334 @ 851fb414; data snapshot 7e2f3471 @ 6b60fdb8",
+    "outcome": "Original job endpoints retained, no schedules activated.",
+    "status": "pending",
+    "next_action": "Requires provider credentials and publishing/caller URL cutover."
+  },
+  {
+    "capability": "verification",
+    "source": "b623c334 @ 851fb414; data snapshot 7e2f3471 @ 6b60fdb8",
+    "outcome": "Latest build OK; 135 test files / 811 tests pass. CSV parser and preservation tests pass. Browser verified imported station card displays 435.9 kWh and 36% battery. Migration checks confirm source key coverage and preservation of existing records.",
+    "status": "partial",
+    "next_action": "Private file downloads and live providers remain unverified; historical readings are now imported."
+  }
+]
