@@ -1,0 +1,8 @@
+{
+  "file": "data/full-export/conversation-compass-customer-trails_261216.backup",
+  "size_bytes": 846020,
+  "sha256": "10f93efea42640577cbb18aa1b4a9a85394fa1dc1adb801b896965236c17e23c",
+  "git_blob_sha": "b85941dd8dee2b503d26e24a2199fd3b41d551cd",
+  "storage_files_included": false,
+  "restore_tested": false
+}
